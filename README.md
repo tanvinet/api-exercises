@@ -1,0 +1,2 @@
+# api-exercises
+Daily practice
